@@ -59,3 +59,7 @@ provide somewhat more functionality out of the box.
 * Routing library
 * Undo-Redo library &mdash; the current Undo atom is not as flexible as it could be.
 * Development tools (visualization of dependency graphs, time travel debugging, ...)
+
+### Homepage
+
+It would be nice to have a polished homepage for Calmm.
