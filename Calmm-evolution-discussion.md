@@ -73,7 +73,7 @@ It would be nice to have a polished homepage for Calmm.
 ### Notes and thoughts
 
 - I have had some people tell me that it's quite confusing that Calmm comes with so many libraries. I think writing own FRP implementation for Calmm is a good idea, and with that done I would say it'd be beneficial to split Calmm into packages such as:
-  - Main Calmm package which comes with all the various smaller utility libraries (with dead code elimination). It would probably be a good idea to make it compatible with EcmaScript observable spec.
+  - Main Calmm package which comes with all the various smaller utility libraries (with dead code elimination). It would probably be a good idea to make Calmm FRP implementation compatible with EcmaScript observable spec.
   - Package which allows you to use Calmm with various VDOM implementations, ie. calmm-react. Another thing to consider is simply to make the VDOM library so generic that it simply works with any observable library which satisfies EcmaScript observable interface [obs[Symbol.observable]](https://github.com/tc39/proposal-observable#observablefrom). I'm not sure how much overhead that would be but that would also be useful when upgrading from existing Calmm to future Calmm as embedded Kefir observables would still work.
   - It'd make sense to keep partial.lenses as separate library.
 - Site for documentation with more concise info and quickstart so it's easier to get started with Calmm. I'd also put all the smaller utility library documentation under this one place.
