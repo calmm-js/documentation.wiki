@@ -5,6 +5,10 @@ the context of actual client projects.  Given that Calmm has now been used in
 several projects, it would make sense to try to develop Calmm further into a
 polished framework on its own.
 
+Feel free to add your own thoughts on what you'd like to see in Calmm or where
+you'd like to see Calmm in the future!  Just start a section with your GitHub
+id.
+
 ## By @polytypic
 
 ### FRP library for Calmm
