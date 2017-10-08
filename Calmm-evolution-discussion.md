@@ -70,7 +70,7 @@ It would be nice to have a polished homepage for Calmm.
 
 ## By @rikutiira
 
-## Notes and thoughts
+### Notes and thoughts
 
 - I have had some people tell me that it's quite confusing that Calmm comes with so many libraries. I think writing own FRP implementation for Calmm is a good idea, and with that done I would say it'd be beneficial to split Calmm into packages such as:
   - Main Calmm package which comes with all the various smaller utility libraries (with dead code elimination). It would probably be a good idea to make it compatible with EcmaScript observable spec.
