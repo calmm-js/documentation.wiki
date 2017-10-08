@@ -21,7 +21,7 @@ Both Bacon and Kefir are quite slow.  Bacon also tends to take a lot of memory.
 Kefir is 5x-10x faster and leaner than Bacon, but it should not be difficult to
 implement Kefir style semantics to run much faster and leaner.
 
-Most.js the performance leader, but its design does not seem optimal for Calmm.
+Most.js is the performance leader, but its design does not seem optimal for Calmm.
 Most.js is about streams of events rather than time-varying properties.  In
 Calmm we mostly deal with time-varying properties where we can and want to
 always have a current value, skip duplicates, and possibly share the properties
