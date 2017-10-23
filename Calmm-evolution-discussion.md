@@ -78,3 +78,5 @@ It would be nice to have a polished homepage for Calmm.
   - It'd make sense to keep partial.lenses as separate library.
 - Site for documentation with more concise info and quickstart so it's easier to get started with Calmm. I'd also put all the smaller utility library documentation under this one place.
 - It would be nice that with Calmm's own FRP implementation everything would be treated as property, and combinators shouldn't convert properties into streams. It might make sense for U.bus to be the only way to create streams and then combinators and other operations would keep these as streams.
+- At the moment some karet.util functions return observables despite dealing with plain values. In future to avoid unnecessary listeners this could be improved upon. This will probably be easy enough to do once karet.util no longer naively uses Kefir's methods.
+- If it's possible to get rid of placeholder variables (U.__) when using curried functions, it would be huge for making the library easier for newcomers to use and understand. U functions synchronously doing wrong things can be very confusing and hard to track.
