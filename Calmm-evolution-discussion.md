@@ -85,5 +85,6 @@ It would be nice to have a polished homepage for Calmm.
 
 ### Notes and thoughts
 
-- it would be great to have a documented workflow and helpers to gradually introduce calmm into a redux project
-  - here is a typical [non solvable issue with redux](https://github.com/reactjs/redux/issues/822)
+- Maybe Calmm could be positioned marketing wise (e.g. on the coming Calmm-website) as a solution to building complex editors for Redux-content. A bit like Redux-sagas.
+- It would be great to have a documented workflow and helpers to gradually introduce calmm into a redux project
+  - Here is a typical [non solvable issue with redux](https://github.com/reactjs/redux/issues/822)
