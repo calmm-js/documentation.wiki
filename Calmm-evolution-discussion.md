@@ -85,4 +85,5 @@ It would be nice to have a polished homepage for Calmm.
 
 ### Notes and thoughts
 
-- it would be great to have a documented workflow and helpers to gradually introduce calmm into a redux project 
+- it would be great to have a documented workflow and helpers to gradually introduce calmm into a redux project
+  - here is a typical [non solvable issue with redux](https://github.com/reactjs/redux/issues/822)
