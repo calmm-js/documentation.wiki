@@ -1,5 +1,9 @@
 Vesa Karvonen has created several slide decks and given several talks on the concepts and methodology of Calmm.
 
+## Courses
+
+* [Introduction to Calmm](https://www.youtube.com/watch?v=dfe7oPjfcOg&list=PLJsimUzffneHgNmFEAlrdsbha8uiU3N9q)
+
 ## Videos
 
 * 2017-06-14 [What is my state?](https://www.youtube.com/watch?v=TW8jq-0h3C4) ([slides](http://calmm-js.github.io/documentation/what-is-my-state/#/))
