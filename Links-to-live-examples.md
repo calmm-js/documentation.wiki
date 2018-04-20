@@ -2,8 +2,8 @@ Feel free to add links to live examples using Calmm here!
 
 # CodeSandbox
 
+* [`polytypic` profile at CodeSandbox](https://codesandbox.io/u/polytypic) has lots of Calmm examples.
 * [A simple form with cancel and save functionality](https://codesandbox.io/s/1y7myr17j)
-* [`polytypic` at CodeSandbox](https://codesandbox.io/u/polytypic)
 
 # Full apps
 
