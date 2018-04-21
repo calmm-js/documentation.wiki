@@ -7,6 +7,8 @@ Feel free to add links to live examples using Calmm here!
 
 # Full apps
 
+ * [Calmm.js Photo Gallery with Contentful integration](http://calmm-gallery.surge.sh) — [Github Repo](https://github.com/stuf/portfolio.calmm)
+
 # Legacy
 
 * [`polytypic` at StackBlitz](https://stackblitz.com/@polytypic)
